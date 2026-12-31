@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "defaultPreset": "standard",
+  "rules": {
+    "revolution": true,
+    "staircaseRevolution": false,
+    "eightCut": true,
+    "elevenBack": true,
+    "spade3Return": true,
+    "bind": true,
+    "gekiBind": false,
+    "staircase": true,
+    "staircaseWrap": false,
+    "fiveSkip": false,
+    "fiveSkipStack": false,
+    "sevenPass": false,
+    "tenDiscard": false,
+    "nineReverse": false,
+    "nineReverseStack": false,
+    "miyakoOchi": true,
+    "foulFinish": {
+      "enabled": true,
+      "onJoker": true,
+      "onEight": true,
+      "onSpade3": true,
+      "onStrongest": true
+    },
+    "joker": {
+      "count": 1,
+      "allowAsSingle": true,
+      "allowInPair": true,
+      "allowInStaircase": true,
+      "jokerBeatsAllInRevolution": true,
+      "ignoresBind": true
+    },
+    "exchange": {
+      "enabled": true,
+      "daifugoToDaihinmin": 2,
+      "fugoToHinmin": 1,
+      "jokerAlwaysStrongest": true
+    },
+    "session": {
+      "playerCount": 4,
+      "roundsPerSession": 5,
+      "firstRoundStarter": "DIAMOND_3",
+      "subsequentRoundStarter": "DAIHINMIN"
+    }
+  },
+  "presets": {
+    "standard": {
+      "label": "標準ルール",
+      "description": "革命・8切り・11バック・スペ3返し・縛り・階段・都落ち・反則上がりを有効にした定番ルール",
+      "overrides": {}
+    },
+    "beginner": {
+      "label": "入門ルール",
+      "description": "革命・8切り・階段・縛りのみを有効にしたシンプルなルール",
+      "overrides": {
+        "elevenBack": false,
+        "spade3Return": false,
+        "gekiBind": false,
+        "fiveSkip": false,
+        "sevenPass": false,
+        "tenDiscard": false,
+        "nineReverse": false,
+        "miyakoOchi": false,
+        "foulFinish": {
+          "enabled": false,
+          "onJoker": false,
+          "onEight": false,
+          "onSpade3": false,
+          "onStrongest": false
+        }
+      }
+    },
+    "localFull": {
+      "label": "フル特殊ルール",
+      "description": "5飛び・7渡し・10捨て・9リバース・激縛りまで全有効にした上級者向けルール",
+      "overrides": {
+        "staircaseRevolution": true,
+        "gekiBind": true,
+        "fiveSkip": true,
+        "sevenPass": true,
+        "tenDiscard": true,
+        "nineReverse": true
+      }
+    }
+  }
+}
