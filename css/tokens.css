@@ -1,0 +1,109 @@
+:root {
+  color-scheme: light;
+
+  /* Brand & MD3 Accent (#4496d3 基準・白文字ボタンはコントラスト確保のため深青) */
+  --md-accent: #4496d3;
+  --md-primary: #1b6ca8;
+  --md-primary-hover: #15578a;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #d3e7f7;
+  --md-on-primary-container: #001e33;
+
+  /* Surfaces */
+  --md-bg: #f3f7fb;
+  --md-surface: #ffffff;
+  --md-surface-container-low: #f7fafd;
+  --md-surface-container: #edf3f8;
+  --md-surface-container-high: #e2ebf3;
+  --md-surface-elevated: #ffffff;
+
+  /* Table felt */
+  --table-bg: #e6f0f8;
+  --table-bg-center: #f4f9fd;
+  --table-border: #c3d6e6;
+
+  /* Text & Outlines */
+  --md-on-surface: #141f29;
+  --md-on-surface-variant: #4a5a6a;
+  --md-outline: #708090;
+  --md-outline-variant: #cdd9e4;
+
+  /* Semantic */
+  --md-success: #146c3e;
+  --md-success-container: #e3f4eb;
+  --md-warning: #8a4b00;
+  --md-warning-container: #fef1db;
+  --md-danger: #b42318;
+  --md-danger-container: #fde4e2;
+  --md-info: #4b2d8a;
+  --md-info-container: #eee7fc;
+
+  /* Playing Cards */
+  --card-bg: #ffffff;
+  --card-border: #b8c6d4;
+  --card-ink-black: #18222d;
+  --card-ink-red: #c62828;
+  --card-shadow: 0 2px 6px rgba(16, 36, 56, 0.14);
+  --card-shadow-selected: 0 8px 18px rgba(27, 108, 168, 0.3);
+
+  /* Elevation & Motion */
+  --shadow-sm: 0 1px 3px rgba(16, 32, 48, 0.08);
+  --shadow-md: 0 8px 28px rgba(16, 32, 48, 0.14);
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Spacing & Layout */
+  --nav-drawer-w: 276px;
+  --nav-rail-w: 88px;
+  --top-bar-h: 58px;
+  --bottom-nav-h: 66px;
+  --touch-min: 48px;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --md-accent: #4496d3;
+  --md-primary: #6ab2e8;
+  --md-primary-hover: #86c4f0;
+  --md-on-primary: #001e33;
+  --md-primary-container: #124368;
+  --md-on-primary-container: #d3e7f7;
+
+  --md-bg: #0c1218;
+  --md-surface: #131c25;
+  --md-surface-container-low: #16202a;
+  --md-surface-container: #1b2733;
+  --md-surface-container-high: #233240;
+  --md-surface-elevated: #1c2834;
+
+  --table-bg: #0f1e2c;
+  --table-bg-center: #162a3c;
+  --table-border: #283f54;
+
+  --md-on-surface: #e5edf4;
+  --md-on-surface-variant: #9db0c3;
+  --md-outline: #6c8093;
+  --md-outline-variant: #2a3a49;
+
+  --md-success: #5fd194;
+  --md-success-container: #132f21;
+  --md-warning: #f5b963;
+  --md-warning-container: #33240f;
+  --md-danger: #ff8c82;
+  --md-danger-container: #3a1818;
+  --md-info: #c2a7ff;
+  --md-info-container: #261a42;
+
+  --card-bg: #f8fbfe;
+  --card-border: #9cb0c4;
+  --card-shadow: 0 3px 8px rgba(0, 0, 0, 0.42);
+  --card-shadow-selected: 0 10px 22px rgba(68, 150, 211, 0.48);
+
+  --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 32px rgba(0, 0, 0, 0.52);
+}
